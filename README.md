@@ -7,3 +7,11 @@ My goals:
 - Understand open-source projects
 - Make meaningful contributions
 - Become a better software engineer
+
+
+
+## What I am learning
+
+- Git branches
+- Git switching
+- Git merging
